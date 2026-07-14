@@ -1,0 +1,39 @@
+{
+  "name": "be-21-javascript-101",
+  "version": "1.0.0",
+  "description": "Learning JavaScript and Node.js fundamentals for Backend AI Engineering through hands-on examples.",
+  "main": "index.js",
+  "type": "commonjs",
+  "author": "Arif Khan",
+  "license": "MIT",
+
+  "scripts": {
+    "start": "node express/sprint-04/mini-rest-api/app.js",
+    "dev": "nodemon express/sprint-04/mini-rest-api/app.js",
+    "sprint1": "node examples/sprint-01/01-javascript-basics.js",
+    "sprint2": "node examples/sprint-02/01-async.js",
+    "runtime": "node examples/sprint-03/01-node-runtime.js",
+    "globals": "node examples/sprint-03/02-global-objects.js",
+    "process": "node examples/sprint-03/03-process.js",
+    "path": "node examples/sprint-03/04-path.js",
+    "os": "node examples/sprint-03/05-os.js",
+    "fs": "node examples/sprint-03/06-fs.js"
+  },
+
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "backend",
+    "express",
+    "learning",
+    "flyrank"
+  ],
+
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
